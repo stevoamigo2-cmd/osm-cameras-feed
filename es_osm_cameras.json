@@ -2067,8 +2067,8 @@
     },
     {
       "id": "osm-992001325",
-      "lat": 41.48317,
-      "lon": 2.2946,
+      "lat": 41.4831818,
+      "lon": 2.2946689,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -22537,6 +22537,13 @@
       "id": "osm-14377265626",
       "lat": 37.3960041,
       "lon": -4.7842404,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14383849602",
+      "lat": 37.4100646,
+      "lon": -4.648723,
       "type": "fixed_camera",
       "confidence": 80
     }

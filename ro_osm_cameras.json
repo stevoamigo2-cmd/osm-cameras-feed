@@ -5382,6 +5382,13 @@
       "lon": 21.9784289,
       "type": "fixed_camera",
       "confidence": 80
+    },
+    {
+      "id": "osm-14397226102",
+      "lat": 47.7127752,
+      "lon": 21.6726693,
+      "type": "fixed_camera",
+      "confidence": 80
     }
   ]
 }
