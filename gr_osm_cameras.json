@@ -4458,6 +4458,13 @@
       "lon": 26.5301862,
       "type": "fixed_camera",
       "confidence": 80
+    },
+    {
+      "id": "osm-14418835495",
+      "lat": 41.4129351,
+      "lon": 28.1717577,
+      "type": "fixed_camera",
+      "confidence": 80
     }
   ]
 }

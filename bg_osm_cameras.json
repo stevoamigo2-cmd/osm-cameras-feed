@@ -687,6 +687,13 @@
       "confidence": 80
     },
     {
+      "id": "osm-12638158070",
+      "lat": 41.218495,
+      "lon": 28.4547354,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
       "id": "osm-12650321662",
       "lat": 42.6760939,
       "lon": 23.3219558,
@@ -879,6 +886,13 @@
       "id": "osm-14395694174",
       "lat": 41.6970028,
       "lon": 26.5301862,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14418835495",
+      "lat": 41.4129351,
+      "lon": 28.1717577,
       "type": "fixed_camera",
       "confidence": 80
     }
