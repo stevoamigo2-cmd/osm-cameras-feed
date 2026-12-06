@@ -478,8 +478,8 @@
     },
     {
       "id": "osm-439356045",
-      "lat": 48.040386,
-      "lon": 16.603518,
+      "lat": 48.0388693,
+      "lon": 16.6027843,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -2998,8 +2998,8 @@
     },
     {
       "id": "osm-4433222386",
-      "lat": 45.7577843,
-      "lon": 21.2332639,
+      "lat": 45.7577787,
+      "lon": 21.2332746,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -7086,8 +7086,8 @@
     },
     {
       "id": "osm-13747961539",
-      "lat": 45.757739,
-      "lon": 21.2339333,
+      "lat": 45.7576861,
+      "lon": 21.2339769,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -7130,13 +7130,6 @@
       "id": "osm-13748576249",
       "lat": 45.7565655,
       "lon": 21.2173503,
-      "type": "fixed_camera",
-      "confidence": 80
-    },
-    {
-      "id": "osm-13758211375",
-      "lat": 47.1386419,
-      "lon": 20.2076775,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -8367,8 +8360,8 @@
     },
     {
       "id": "osm-14290842555",
-      "lat": 46.9315902,
-      "lon": 17.2442191,
+      "lat": 46.9316317,
+      "lon": 17.2442853,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -8761,13 +8754,6 @@
       "id": "osm-14361970332",
       "lat": 47.4489254,
       "lon": 19.1134286,
-      "type": "fixed_camera",
-      "confidence": 80
-    },
-    {
-      "id": "osm-14361970333",
-      "lat": 48.1007012,
-      "lon": 20.7505196,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -9300,6 +9286,76 @@
       "id": "osm-14426673733",
       "lat": 47.1778327,
       "lon": 20.3924844,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14432708299",
+      "lat": 47.8197463,
+      "lon": 16.2420904,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14434236305",
+      "lat": 47.3404361,
+      "lon": 18.7625027,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14438057220",
+      "lat": 45.824459,
+      "lon": 20.4631767,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14443709247",
+      "lat": 47.8111107,
+      "lon": 16.2030413,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14443713301",
+      "lat": 47.8197122,
+      "lon": 16.2421113,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14456077945",
+      "lat": 47.2047661,
+      "lon": 19.284539,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14456077946",
+      "lat": 47.3119593,
+      "lon": 18.9024762,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14456077947",
+      "lat": 46.3592611,
+      "lon": 17.8435006,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14456185730",
+      "lat": 47.6271797,
+      "lon": 17.7342993,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14456221101",
+      "lat": 47.475163,
+      "lon": 21.5903234,
       "type": "fixed_camera",
       "confidence": 80
     }

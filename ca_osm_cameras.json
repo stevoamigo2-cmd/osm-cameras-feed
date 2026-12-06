@@ -331,8 +331,8 @@
     },
     {
       "id": "osm-3815837812",
-      "lat": 53.5813548,
-      "lon": -113.5061666,
+      "lat": 53.5813886,
+      "lon": -113.5062276,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -359,15 +359,15 @@
     },
     {
       "id": "osm-4065635400",
-      "lat": 52.1409728,
-      "lon": -106.6116486,
+      "lat": 52.14113,
+      "lon": -106.6116392,
       "type": "fixed_camera",
       "confidence": 80
     },
     {
       "id": "osm-4065636132",
-      "lat": 52.0970943,
-      "lon": -106.6044777,
+      "lat": 52.097119,
+      "lon": -106.6044616,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -737,8 +737,8 @@
     },
     {
       "id": "osm-5648589185",
-      "lat": 50.0334618,
-      "lon": -110.6618826,
+      "lat": 50.0334485,
+      "lon": -110.6627867,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -765,8 +765,8 @@
     },
     {
       "id": "osm-5648619279",
-      "lat": 50.0334649,
-      "lon": -110.6594839,
+      "lat": 50.0334744,
+      "lon": -110.6587372,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -793,8 +793,8 @@
     },
     {
       "id": "osm-5648624485",
-      "lat": 50.0343762,
-      "lon": -110.659486,
+      "lat": 50.0343916,
+      "lon": -110.6595023,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -821,8 +821,8 @@
     },
     {
       "id": "osm-5648624699",
-      "lat": 50.0343715,
-      "lon": -110.6618856,
+      "lat": 50.034393,
+      "lon": -110.6619226,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -2732,15 +2732,15 @@
     },
     {
       "id": "osm-9878211682",
-      "lat": 52.1409782,
-      "lon": -106.6120196,
+      "lat": 52.141142,
+      "lon": -106.6120089,
       "type": "fixed_camera",
       "confidence": 80
     },
     {
       "id": "osm-9878211699",
-      "lat": 52.0970951,
-      "lon": -106.6048193,
+      "lat": 52.0971206,
+      "lon": -106.6048059,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -3259,6 +3259,13 @@
       "id": "osm-11702651550",
       "lat": 47.716747,
       "lon": -122.3289709,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-11800291307",
+      "lat": 42.5313895,
+      "lon": -92.3877579,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -4691,6 +4698,13 @@
       "confidence": 80
     },
     {
+      "id": "osm-13427509102",
+      "lat": 45.0295331,
+      "lon": -93.2879653,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
       "id": "osm-13446790721",
       "lat": 44.4493931,
       "lon": -73.1765611,
@@ -5037,6 +5051,27 @@
       "id": "osm-14042216834",
       "lat": 49.2449752,
       "lon": -123.0644627,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14053405101",
+      "lat": 51.1830965,
+      "lon": -114.1352401,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14055242577",
+      "lat": 45.013193,
+      "lon": -93.2731456,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14055245020",
+      "lat": 45.0129981,
+      "lon": -93.2747782,
       "type": "fixed_camera",
       "confidence": 80
     },
@@ -5716,6 +5751,34 @@
       "id": "osm-14413876895",
       "lat": 47.5397,
       "lon": -52.7306,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14431487035",
+      "lat": 52.1438756,
+      "lon": -106.6664395,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14432689130",
+      "lat": 43.428686,
+      "lon": -96.7071096,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14456397550",
+      "lat": 42.4761752,
+      "lon": -92.3218178,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14456397551",
+      "lat": 42.4882655,
+      "lon": -92.3354797,
       "type": "fixed_camera",
       "confidence": 80
     }
