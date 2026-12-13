@@ -8219,20 +8219,6 @@
       "confidence": 80
     },
     {
-      "id": "osm-7272402599",
-      "lat": 61.486123,
-      "lon": 23.7652731,
-      "type": "fixed_camera",
-      "confidence": 80
-    },
-    {
-      "id": "osm-7272402600",
-      "lat": 61.4862805,
-      "lon": 23.7664761,
-      "type": "fixed_camera",
-      "confidence": 80
-    },
-    {
       "id": "osm-7284410739",
       "lat": 64.7964221,
       "lon": 20.7425808,

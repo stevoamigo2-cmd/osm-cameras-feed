@@ -14806,20 +14806,6 @@
       "confidence": 80
     },
     {
-      "id": "osm-7272402599",
-      "lat": 61.486123,
-      "lon": 23.7652731,
-      "type": "fixed_camera",
-      "confidence": 80
-    },
-    {
-      "id": "osm-7272402600",
-      "lat": 61.4862805,
-      "lon": 23.7664761,
-      "type": "fixed_camera",
-      "confidence": 80
-    },
-    {
       "id": "osm-7280778743",
       "lat": 59.8634279,
       "lon": 29.9870646,
@@ -26349,13 +26335,6 @@
       "confidence": 80
     },
     {
-      "id": "osm-11554104628",
-      "lat": 59.9400479,
-      "lon": 30.3780766,
-      "type": "fixed_camera",
-      "confidence": 80
-    },
-    {
       "id": "osm-11563977291",
       "lat": 60.0616302,
       "lon": 29.9726888,
@@ -30895,6 +30874,13 @@
       "id": "osm-14424796210",
       "lat": 59.7757649,
       "lon": 30.32664,
+      "type": "fixed_camera",
+      "confidence": 80
+    },
+    {
+      "id": "osm-14483573577",
+      "lat": 59.7480994,
+      "lon": 30.1027891,
       "type": "fixed_camera",
       "confidence": 80
     }
